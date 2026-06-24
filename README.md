@@ -10,8 +10,6 @@ I'm a PhD researcher at Stanford's Emmett Interdisciplinary Program in Environme
 - **The oil transition, priced.** First-author work building country-level extraction cost curves and Monte Carlo demand-displacement models under NGFS climate-policy scenarios (GCAM, REMIND-MAgPIE), mapping the valuation gap between markets and Paris-aligned pathways.
 - **Cost-and-carbon for climate solutions.** A parallel effort, supported by a Stanford Sustainability Accelerator award, applying the same framework to emerging technologies including low-carbon construction.
 
-What I care about is making the evaluation of emerging technology faster and more trustworthy, by keeping every assumption visible and every number traceable to the literature it came from.
-
 **Toolbox:** Python · R · techno-economic analysis (TEA) · life-cycle assessment (LCA) · Monte Carlo uncertainty quantification · agentic LLM pipelines (LangChain, LangGraph) · integrated-assessment modeling · GHG accounting (Scope 1/2/3)
 
 **Find me**
